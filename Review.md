@@ -1,10 +1,10 @@
 ## Review Images
 
-### PB96rDH_.png 
-[[images/6379753291e2a72666d7e173cfc358ed4516e38b/PB96rDH_.png]]
+### Screen Shot 2017-03-24 at 2.57.58 PM.png 
+[[images/21e57e6eb405acaf2681b9d24a1bad110839c47f/Screen Shot 2017-03-24 at 2.57.58 PM.png]]
 
-### ._PB96rDH_.png 
-[[images/6379753291e2a72666d7e173cfc358ed4516e38b/._PB96rDH_.png]]
+### ._Screen Shot 2017-03-24 at 2.57.58 PM.png 
+[[images/21e57e6eb405acaf2681b9d24a1bad110839c47f/._Screen Shot 2017-03-24 at 2.57.58 PM.png]]
 
-[Prior revision (only when viewing history)](#<Rugged::Commit:0x007ffb13180ae0>)
+[Prior revision (only when viewing history)](21e57e6eb405acaf2681b9d24a1bad110839c47f)
 
